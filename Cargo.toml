@@ -1,9 +1,9 @@
 [package]
 name = "please"
 # Use `YYMM.0.n` for Cargo and `YYMM.n` for release tags.
-version = "2611.0.28"
+version = "2701.0.1"
 edition = "2024"
-rust-version = "1.99"
+rust-version = "1.101"
 
 [dependencies]
 crossterm = { version = "0.29", default-features = false }
